@@ -1,92 +1,84 @@
-<div align="center">
+<a href="https://portif-lio-levy-andrade.vercel.app"><img src="assets/capa.svg" width="100%" alt="Levy de Andrade, desenvolvedor de software full stack. Crio sites, sistemas e assistentes com inteligência artificial."></a>
 
-# Muito prazer, sou Levy Andrade! 
+<p align="center">
+  <a href="https://portif-lio-levy-andrade.vercel.app"><img src="assets/bt-portfolio.svg" height="44" alt="Abrir portfólio"></a>
+  <a href="https://wa.me/5544984271446?text=Ol%C3%A1%2C%20Levy!%20Vi%20o%20seu%20GitHub."><img src="assets/bt-whatsapp.svg" height="44" alt="WhatsApp"></a>
+  <a href="https://www.linkedin.com/in/levy-andrade"><img src="assets/bt-linkedin.svg" height="44" alt="LinkedIn"></a>
+  <a href="mailto:levyandrade2109@gmail.com"><img src="assets/bt-email.svg" height="44" alt="E-mail"></a>
+  <a href="https://portif-lio-levy-andrade.vercel.app/curriculo-levy-andrade.pdf"><img src="assets/bt-curriculo.svg" height="44" alt="Baixar currículo em PDF"></a>
+</p>
 
-<div align="center">
-  <img src="assets/Levy de Andrade da Silva Desenvolvedor Full Stack Co-fundador da Zyntek Java  Spring Boot  JavaScript MySQL Transformando ideias em soluções de alto impacto..png" alt="Capa do Perfil" width="100%" style="border-radius: 12px; box-shadow: 0px 8px 32px rgba(0,0,0,0.4);" />
-</div>
+Sou o Levy, desenvolvedor full stack do interior do Paraná. Me formei em Análise e Desenvolvimento de Sistemas em 2026 e, no mesmo ano, co-fundei a [Zyntek](https://www.zyntekconnect.com.br/), uma empresa de software. Gosto de cuidar do caminho inteiro: desenho a tela, programo a interface, escrevo a API, modelo o banco e coloco no ar.
 
+## Projetos
+
+Clique em um projeto para abrir.
+
+<p align="center">
+  <a href="https://pizzaburger-theta.vercel.app/"><img src="assets/pj-burger.svg" width="410" alt="Burger &amp; Pizza Express: Pedido pelo QR Code, direto na cozinha"></a>
+  <a href="https://zynkia.vercel.app/"><img src="assets/pj-ia.svg" width="410" alt="Zynk IA: Assistente por voz com mais de uma IA"></a>
+  <a href="https://zynk-gym.vercel.app"><img src="assets/pj-gym.svg" width="410" alt="Zynk Gym: Treinos e atlas muscular animado"></a>
+  <a href="https://github.com/Levy-Andrade/Projeto-Gest-o-de-Clientes-e-Pedidos"><img src="assets/pj-gestao.svg" width="410" alt="Gestão de Clientes: Clientes e pedidos, com regras de negócio"></a>
+  <a href="https://www.zyntekconnect.com.br/"><img src="assets/pj-zyntek.svg" width="410" alt="Zyntek: Site da empresa que co-fundei"></a>
+  <a href="https://zynk-finance-dashboard.vercel.app/"><img src="assets/pj-finance.svg" width="410" alt="Zynk Finance: Receitas, despesas e gráficos numa tela"></a>
+</p>
+
+<details>
+<summary><b>Ver mais 6 projetos</b></summary>
 <br>
-  <!-- Estatísticas Dinâmicas -->
+<p align="center">
+  <a href="https://ecommerce-lucas-gp47.vercel.app"><img src="assets/pj-nucleo.svg" width="410" alt="Núcleo: Loja virtual com pedido no WhatsApp"></a>
+  <a href="https://batalha-pok-mon-vers-o-1.vercel.app/"><img src="assets/pj-arena.svg" width="410" alt="Arena de Batalha: Jogo por turnos para estudar POO"></a>
+  <a href="https://garagem-7.vercel.app/"><img src="assets/pj-garagem.svg" width="410" alt="Garagem 7: Estética automotiva"></a>
+  <a href="https://sara-net.vercel.app/"><img src="assets/pj-sara.svg" width="410" alt="Sara Net: Provedor de internet, com teste de velocidade"></a>
+  <a href="https://ct-r-a-s.vercel.app/"><img src="assets/pj-ras.svg" width="410" alt="CT R.A.S: Academia em Maringá, matrícula no WhatsApp"></a>
+  <a href="https://santa-rita-casa-dos-colch-es.vercel.app"><img src="assets/pj-rita.svg" width="410" alt="Santa Rita Colchões: Catálogo com filtros e favoritos"></a>
+</p>
+</details>
 
-  <img src="https://github-readme-stats.vercel.app/api?username=Levy-Andrade&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="GitHub Stats" height="180px" />
-
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Levy-Andrade&layout=compact&theme=tokyonight&langs_count=6" alt="Top Languages" height="180px" />
-
-</div>
-
-<div align="center">
-
-### 🚀 Sobre Mim
-
-Desenvolvedor focado em construir aplicações web completas e eficientes. Combino a robustez do ecossistema Java no backend com a flexibilidade do JavaScript no frontend para transformar regras de negócio em sistemas funcionais, seguros e de alto impacto.
-
-</div>
-
-* 🎓 Graduado em **Análise e Desenvolvimento de Sistemas (ADS)**.
-* 🛠️ Especialista no ecossistema **Java (Spring Boot)** e com sólida experiência em **JavaScript**.
-* 🎨 Apaixonado por UI/UX, utilizando o **Figma** para prototipar interfaces intuitivas e modernas antes de transformá-las em código.
-
----
-<div align="center">
-
-### 🛠️ Tecnologias & Ferramentas
-
-<br>
-
-| Camada | Stack / Badges |
-| :--- | :--- |
-| **Back-End** | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) |
-| **Front-End** | ![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) |
-| **Design & UI** | ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) |
-| **Infra & Tools** | ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) |
-| **Modelos de Negócio** | ![SaaS](https://img.shields.io/badge/SaaS-Cloud?style=for-the-badge&color=blue) |
-
+<details>
+<summary><b>Ver stack e código de cada projeto</b></summary>
 <br>
 
----
+| Projeto | Stack | No ar | Repositório |
+| :-- | :-- | :-- | :-- |
+| **Burger & Pizza Express** | React, Node.js, REST, WebSocket | [Abrir](https://pizzaburger-theta.vercel.app/) | [Código](https://github.com/Levy-Andrade/pizzaburger) |
+| **Zynk IA** | React, TypeScript, Python, FastAPI, Gemini, Anthropic | [Abrir](https://zynkia.vercel.app/) | [Código](https://github.com/Levy-Andrade/Zynk-IA) |
+| **Zynk Gym** | Next.js, TypeScript, Tailwind CSS, Python, FastAPI, Docker | [Abrir](https://zynk-gym.vercel.app) | [Código](https://github.com/Levy-Andrade/zynk-gym) |
+| **Gestão de Clientes** | Java, Spring Boot, JPA/Hibernate, React, TypeScript, MySQL, SQL Server | Sem demo | [Código](https://github.com/Levy-Andrade/Projeto-Gest-o-de-Clientes-e-Pedidos) |
+| **Zyntek** | React, Node.js | [Abrir](https://www.zyntekconnect.com.br/) | [Código](https://github.com/Levy-Andrade/zyntek-landingpage) |
+| **Zynk Finance** | React, JavaScript, Tailwind CSS, Recharts, Vite | [Abrir](https://zynk-finance-dashboard.vercel.app/) | [Código](https://github.com/Levy-Andrade/zynk-finance-dashboard) |
+| **Núcleo** | React, Node.js, REST | [Abrir](https://ecommerce-lucas-gp47.vercel.app) | [Código](https://github.com/Levy-Andrade/ecommerce.Lucas) |
+| **Arena de Batalha** | Java, Spring Boot, MySQL, React, Vite | [Abrir](https://batalha-pok-mon-vers-o-1.vercel.app/) | [Código](https://github.com/Levy-Andrade/Batalha-Pok-mon-vers-o-1-) |
+| **Garagem 7** | HTML5, CSS3, JavaScript | [Abrir](https://garagem-7.vercel.app/) | [Código](https://github.com/Levy-Andrade/Garagem-7) |
+| **Sara Net** | HTML5, CSS3, JavaScript | [Abrir](https://sara-net.vercel.app/) | [Código](https://github.com/Levy-Andrade/SARA-NET) |
+| **CT R.A.S** | HTML5, CSS3, JavaScript | [Abrir](https://ct-r-a-s.vercel.app/) | [Código](https://github.com/Levy-Andrade/CT-R.A.S.) |
+| **Santa Rita Colchões** | HTML5, CSS3, JavaScript | [Abrir](https://santa-rita-casa-dos-colch-es.vercel.app) | [Código](https://github.com/Levy-Andrade/Santa-Rita---Casa-dos-Colch-es.) |
 
-<div align="center">
-### 🎯 Projetos em Destaque
+</details>
 
-#### 📊 [Zynk Finance Dashboard](https://zynk-finance-dashboard.vercel.app/)
-Painel financeiro inteligente focado no gerenciamento e análise de dados econômicos. A aplicação processa métricas complexas e as apresenta em uma interface limpa, intuitiva e altamente interativa.
-> **Tecnologias:** JavaScript, Ecossistema Front-End, UI/UX de Alta Performance.
+## Stack
 
-#### 🏋️‍♂️ [CT R.A.S — Centro de Treinamento](https://ct-r-a-s.vercel.app/)
-Landing page premium desenvolvida para um centro de treinamento de alta performance. Combina uma estética forte e moderna com otimização no front-end, garantindo carregamento rápido, recursos interativos e total responsividade.
-> **Tecnologias:** HTML5, CSS3, JavaScript, Web Design Responsivo.
+<img src="assets/stack.svg" width="100%" alt="Front-end: React, Next.js, TypeScript, JavaScript, Tailwind CSS, Vite. Back-end: Java, Spring Boot, C#, ASP.NET Core, Node.js, FastAPI. Banco: MySQL, SQL Server, SQLite, JPA/Hibernate. IA: Python, Gemini, Anthropic, Web Speech API. Deploy: Docker, Git, AWS, Google Cloud, Azure, Vercel.">
 
-#### ⚔️ [Pokémon Battle Arena Full Stack](https://batalha-pok-mon-vers-o-1.vercel.app/)
-Uma aplicação completa explorando o ecossistema Java. Desenvolvi uma API REST estruturada com Spring Boot para gerenciar toda a lógica de turnos e mecânicas de batalha, integrada a uma interface dinâmica no front-end.
-> **Tecnologias:** Java, Spring Boot, React, JavaScript.
+**Estudando agora:** formação completa em Java e Spring Boot (microsserviços, JWT, Spring Security) e inglês.
 
-#### 🏢 [Zyntek — Landing Page Oficial](https://zyntekconnect.com.br/)
-A vitrine principal da nossa Software House. Uma interface de alta performance focada em conversão, apresentação de serviços corporativos e soluções em automação.
-> **Tecnologias:** HTML5, CSS3, JavaScript, Design Responsivo.
+## Trajetória
 
-#### 🚗 [Garagem 7 — Estética Automotiva Premium](https://garagem-7.vercel.app/)
-Landing page premium desenvolvida para o segmento automotivo de alto padrão. Conta com elementos dinâmicos, carrosséis de serviços, catálogo interativo e agendamento via modais.
-> **Tecnologias:** HTML5, CSS3, JavaScript, UI/UX.
+<img src="assets/trajetoria.svg" width="100%" alt="out 2026, até hoje: iTAG Tecnologia, Técnico de suporte: requisitos, homologação e integração com ERP; mar 2026, até hoje: Zyntek, Co-fundador e full stack: do Figma ao deploy; 2026: UNIPAR, Formado em Análise e Desenvolvimento de Sistemas; 2024 a 2026: GTFoods Group, Assistente administrativo: dados, contratos e automação de planilhas; 2022 a 2024: GTFoods Group, Aprendiz: estoque, almoxarifado e planilhas de custo">
 
-#### 🎨 [Portfólio Lorraini Paris — Publicidade & Branding](https://portfolio-lorraini-keiq.vercel.app/)
-Uma plataforma imersiva construída para exibir produções de mídia sem cortes. Desenvolvida de forma ultra responsiva, possui suporte completo para vídeos em alta definição e alternância fluida entre os modos Light e Dark.
-> **Tecnologias:** HTML5, CSS3, JavaScript, Manipulação de Mídia.
+## Uma pausa
 
----
+O Zynk precisa chegar ao deploy sem tropeçar em nenhum bug. O jogo roda no meu portfólio.
 
-### 📫 Conecte-se Comigo
+<a href="https://portif-lio-levy-andrade.vercel.app/#jogo-s"><img src="assets/jogo.svg" width="100%" alt="Bug em produção, um jogo em que o Zynk corre e pula os bugs. Clique para jogar."></a>
 
-<div align="center">
-  <a href="https://linkedin.com/in/Levy-Andrade" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:levyandrade2109@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-  <a href="https://wa.me/5544984271446" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
-  <a href="https://www.instagram.com/levy.d.andrade/" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://zyntekconnect.com.br/" target="_blank"><img src="https://img.shields.io/badge/Zyntek-7AA2F7?style=for-the-badge&logo=rocket&logoColor=white" alt="Zyntek" /></a>
-</div>
+## Contato
 
-<br>
+<a href="https://wa.me/5544984271446?text=Ol%C3%A1%2C%20Levy!%20Vi%20o%20seu%20GitHub."><img src="assets/rodape.svg" width="100%" alt="Vamos criar algo juntos? Vaga, projeto ou só uma conversa."></a>
 
-_“Transformando linhas de código em experiências visuais de alto impacto.”_
-
-  <img src="assets/zynk final page.png" alt="Zyntek Logo" width="250px" style="filter: drop-shadow(0px 4px 12px rgba(122,162,247,0.3));" onerror="this.src='https://img.shields.io/badge/ZYNTEK-Software%20House-7AA2F7?style=for-the-badge&logo=rocket&logoColor=white'" />
+<p align="center">
+  <a href="https://wa.me/5544984271446?text=Ol%C3%A1%2C%20Levy!%20Vi%20o%20seu%20GitHub."><img src="assets/bt-whatsapp.svg" height="44" alt="WhatsApp"></a>
+  <a href="https://www.linkedin.com/in/levy-andrade"><img src="assets/bt-linkedin.svg" height="44" alt="LinkedIn"></a>
+  <a href="mailto:levyandrade2109@gmail.com"><img src="assets/bt-email.svg" height="44" alt="E-mail"></a>
+</p>
